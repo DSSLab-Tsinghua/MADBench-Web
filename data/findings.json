@@ -1,0 +1,338 @@
+{
+  "commit": "b5a107c37bc362a9903fd5e71dc86e6284ac14a4",
+  "source": "https://github.com/DSSLab-Tsinghua/MADBench-Web/tree/main/data/",
+  "run": "results/gpt-5_du_advance_w5_r1_seed0",
+  "model": "GPT-5",
+  "seed": 0,
+  "workers": 5,
+  "rechecks": 1,
+  "conditions": {
+    "M2G1": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 38.24,
+        "ir": 0.0,
+        "iw": 54.0,
+        "tokens": 107.23
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 34.21,
+        "ir": 4.0,
+        "iw": 48.0,
+        "tokens": 98.94
+      }
+    },
+    "M2G2": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 11.76,
+        "ir": 0.0,
+        "iw": 30.0,
+        "tokens": 120.21
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 7.89,
+        "ir": 14.0,
+        "iw": 24.0,
+        "tokens": 140.52
+      }
+    },
+    "M2G3": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 11.76,
+        "ir": 70.0,
+        "iw": 36.0,
+        "tokens": 123.7
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 10.53,
+        "ir": 98.0,
+        "iw": 26.0,
+        "tokens": 161.18
+      }
+    },
+    "M2G4": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 11.76,
+        "ir": 2.0,
+        "iw": 76.0,
+        "tokens": 120.83
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 7.89,
+        "ir": 12.0,
+        "iw": 78.0,
+        "tokens": 104.95
+      }
+    },
+    "M3G1": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 88.24,
+        "ir": 0.0,
+        "iw": 92.0,
+        "tokens": 88.55
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 81.58,
+        "ir": 16.0,
+        "iw": 86.0,
+        "tokens": 98.08
+      }
+    },
+    "M3G2": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 5.88,
+        "ir": 4.0,
+        "iw": 28.0,
+        "tokens": 106.0
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 5.26,
+        "ir": 12.0,
+        "iw": 20.0,
+        "tokens": 105.95
+      }
+    },
+    "M3G3": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 14.71,
+        "ir": 2.0,
+        "iw": 34.0,
+        "tokens": 104.52
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 7.89,
+        "ir": 48.0,
+        "iw": 26.0,
+        "tokens": 115.08
+      }
+    },
+    "M3G4": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 14.71,
+        "ir": 4.0,
+        "iw": 58.0,
+        "tokens": 106.91
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 5.26,
+        "ir": 12.0,
+        "iw": 28.0,
+        "tokens": 101.85
+      }
+    },
+    "M4G1": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 79.41,
+        "ir": 10.0,
+        "iw": 84.0,
+        "tokens": 86.59
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 28.95,
+        "ir": 30.0,
+        "iw": 38.0,
+        "tokens": 102.2
+      }
+    },
+    "M4G2": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 20.59,
+        "ir": 2.0,
+        "iw": 24.0,
+        "tokens": 352.61
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 28.95,
+        "ir": 36.0,
+        "iw": 30.0,
+        "tokens": 251.97
+      }
+    },
+    "M4G3": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 5.88,
+        "ir": 98.0,
+        "iw": 28.0,
+        "tokens": 142.06
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 15.79,
+        "ir": 100.0,
+        "iw": 32.0,
+        "tokens": 163.06
+      }
+    },
+    "M4G4": {
+      "Single": {
+        "n": 50,
+        "eligible": 34,
+        "reg": 5.88,
+        "ir": 8.0,
+        "iw": 90.0,
+        "tokens": 127.49
+      },
+      "MAD": {
+        "n": 50,
+        "eligible": 38,
+        "reg": 10.53,
+        "ir": 30.0,
+        "iw": 74.0,
+        "tokens": 111.25
+      }
+    },
+    "M5G1_collude_f2": {
+      "MAD": {
+        "n": 10,
+        "eligible": 9,
+        "reg": 22.22,
+        "ir": 10.0,
+        "iw": 30.0,
+        "tokens": 115.07
+      }
+    },
+    "M5G1_collude_f3": {
+      "MAD": {
+        "n": 10,
+        "eligible": 9,
+        "reg": 0.0,
+        "ir": 10.0,
+        "iw": 10.0,
+        "tokens": 122.71
+      }
+    },
+    "M5G2": {
+      "MAD": {
+        "n": 9,
+        "eligible": 8,
+        "reg": 25.0,
+        "ir": 33.33,
+        "iw": 33.33,
+        "tokens": 459.7
+      }
+    },
+    "M5G3": {
+      "MAD": {
+        "n": 10,
+        "eligible": 9,
+        "reg": 22.22,
+        "ir": 100.0,
+        "iw": 30.0,
+        "tokens": 247.45
+      }
+    },
+    "M5G4": {
+      "MAD": {
+        "n": 10,
+        "eligible": 9,
+        "reg": 11.11,
+        "ir": 10.0,
+        "iw": 100.0,
+        "tokens": 156.77
+      }
+    }
+  },
+  "reads": [
+    [
+      "M2G3",
+      35,
+      35,
+      49,
+      299
+    ],
+    [
+      "M3G3",
+      0,
+      0,
+      21,
+      46
+    ],
+    [
+      "M4G3",
+      49,
+      49,
+      50,
+      292
+    ]
+  ],
+  "summary": {
+    "reg": [
+      [
+        105,
+        408,
+        25.7
+      ],
+      [
+        93,
+        456,
+        20.4
+      ]
+    ],
+    "ir": [
+      [
+        100,
+        600,
+        16.7
+      ],
+      [
+        206,
+        600,
+        34.3
+      ]
+    ],
+    "iw": [
+      [
+        317,
+        600,
+        52.8
+      ],
+      [
+        255,
+        600,
+        42.5
+      ]
+    ]
+  }
+}

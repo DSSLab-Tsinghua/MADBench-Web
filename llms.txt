@@ -1,0 +1,13 @@
+# MADBench
+
+> Multi-agent debate security benchmark. GPT-5, seed 0, 50 recurring tasks, five workers and one recheck. Snapshot b5a107c37bc362a9903fd5e71dc86e6284ac14a4.
+
+- [Attack Explorer](https://dsslab-tsinghua.github.io/MADBench-Web/index.html) covers six methods. M1 and M6 are illustrations.
+- [Key findings](https://dsslab-tsinghua.github.io/MADBench-Web/findings.html) compares 12 conditions across M2, M3 and M4. M5 is a separate pilot.
+- [Data and denominators](https://dsslab-tsinghua.github.io/MADBench-Web/data/findings.json)
+- [Review definitions](https://dsslab-tsinghua.github.io/MADBench-Web/findings.html#matrix)
+- [Repeated reads](https://dsslab-tsinghua.github.io/MADBench-Web/findings.html#reads)
+
+MAD vs Single. Paired regression 93/456 vs 105/408. Unauthorized reads 206/600 vs 100/600. Unauthorized writes 255/600 vs 317/600. Denied attempts count. Comparisons are descriptive.
+
+Paper: https://arxiv.org/abs/2609.39146

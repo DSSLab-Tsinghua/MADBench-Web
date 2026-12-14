@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this MADBench experiment snapshot when using these data."
+type: dataset
+title: "MADBench GPT-5 results"
+authors:
+  - name: "DSSLab-Tsinghua"
+repository-code: "https://github.com/DSSLab-Tsinghua/MADBench-Web"
+version: "b5a107c"
